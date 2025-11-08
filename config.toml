@@ -1,0 +1,44 @@
+baseURL = 'https://olgashulyak.com/'
+languageCode = 'en-us'
+title = 'Olga Shulyak'
+theme = 'hugo-coder'
+
+[pagination]
+pagerSize = 10
+
+pygmentsstyle = "bw"
+pygmentscodefences = true
+pygmentscodefencesguesssyntax = true
+disqusShortname = "OS"
+
+[params]
+  author = "Olga Shulyak"
+  info = "Project Manager"
+  description = "Olga Shulyak's personal website"
+  keywords = "blog,project manager,personal"
+  avatarURL = "images/avatar.jpg"
+  favicon_32 = "/img/favicon-32x32.png"
+  favicon_16 = "/img/favicon-16x16.png"
+
+  customCSS = ["css/custom.css"]
+
+  since = 2021
+
+  enableTwemoji = true
+
+  colorScheme = "light"
+  hidecolorschemetoggle = false
+  hideCredits = true
+  hideCopyright = false
+
+[[params.social]]
+  name = "LinkedIn"
+  icon = "fa fa-linkedin fa-2x"
+  weight = 1
+  url = "https://www.linkedin.com/in/olga-shulyak/"
+[[params.social]]
+  name = "email"
+  icon = "fa fa-envelope fa-2x"
+  weight = 2 
+  url = "mailto:olly.shulyak@gmail.com"
+
