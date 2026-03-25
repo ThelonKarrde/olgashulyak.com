@@ -13,9 +13,9 @@ disqusShortname = "OS"
 
 [params]
   author = "Olga Shulyak"
-  info = "Project Manager"
+  info = "Product Manager"
   description = "Olga Shulyak's personal website"
-  keywords = "blog,project manager,personal"
+  keywords = "blog,product manager,personal"
   avatarURL = "images/avatar.jpg"
   favicon_32 = "/img/favicon-32x32.png"
   favicon_16 = "/img/favicon-16x16.png"
